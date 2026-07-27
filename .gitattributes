@@ -1,0 +1,13 @@
+* text=auto
+
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.cs text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+
+# Unity YAML uses a trailing space for empty serialized values.
+*.asset text eol=lf -whitespace
+*.meta text eol=lf -whitespace
+*.prefab text eol=lf -whitespace
+*.unity text eol=lf -whitespace
